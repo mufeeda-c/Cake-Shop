@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h3 {
+    font-family: "Playwrite AU QLD", cursive;
+}
+
+body {
+    background-color: rgba(254, 202, 204);
+}
+
+header {
+    width: 100%;
+    position: fixed;
+    background-color: transparent;
+    top: 0px;
+    height: 60px;
+    padding: 20px;
+    margin-left: 20px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: rgb(249, 68, 68)
+}
+
+#banner {
+    background-image: url("https://media.istockphoto.com/id/1263057880/vector/seamless-pattern-of-hand-drawn-outline-cupcakes-on-pink-background-design.jpg?s=1024x1024&w=is&k=20&c=cf32YsMwV01xQWbtM6t2lSg_wpRjml9krdQIJukjYVE=");
+    width: 100%;
+    height: 600px;
+}
+
+#banner div {
+    position: absolute;
+    left: 25%;
+    top: 30%;
+}
+
+#banner div h1,
+#banner div h2 {
+    text-shadow: 3px 5px 7px white;
+}
+
+.bannerhead {
+    font-size: 100px;
+}
+
+.bannerHead2 {
+    font-size: 40px;
+}
+
+#menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+#menu h1 {
+    font-size: 40px;
+    margin: 20px;
+}
+
+#menu p {
+    font-size: 30px;
+    padding-bottom: 20px;
+}
+
+#menudiv {
+    width: 90%;
+    background-color: rgb(247, 182, 184);
+    /* height: 600px; */
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 20px 40px 20px;
+}
+
+.col {
+    /* margin-top: 40px; */
+    width: 290px;
+    height: 380px;
+    background-color: rgba(255, 255, 255, 0.722);
+    --border-radius: 1.25rem;
+    border-radius: var(--border-radius);
+    --border-width: 0.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.colp {
+    font-size: 20px;
+    margin: 10px 10px 0px 10px;
+}
+
+.col img {
+    width: 290px;
+    /* height: 200px; */
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+footer {
+    height: 500px;
+    width: 100%;
+    background-position: top;
+    background-image: url('./footer.png');
+    display: flex;
+    justify-content: space-around;
+}
+
+.colf1 {
+    height: 500px;
+    width: 35%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+.colf1 h3 {
+    font-size: 50px;
+    padding-top: 50px;
+    /* font-weight: 1000; */
+}
+
+.colf1 h1,
+.colf1 h3,
+.colf1 h4 {
+    padding-left: 50px;
+
+}
+
+.colf2 {
+    height: 500px;
+    width: 60%;
+}
+
+.rowf2 {
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rowf22 {
+    display: flex;
+    justify-content: space-around;
+}
+
+input {
+    background-color: transparent;
+    color: rgb(249, 68, 68);
+    width: 550px;
+    height: 40px;
+    border-radius: 1em;
+    border-color: white;
+}
+
+#iconhead {
+    padding: 0;
+    padding-left: 48px;
+    font-size: xx-large;
+}
